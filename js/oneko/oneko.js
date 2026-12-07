@@ -8,6 +8,7 @@
   if (isReducedMotion) return;
 
   const nekoEl = document.createElement("div");
+  const listeners = new AbortController();
   let persistPosition = true;
 
   let nekoPosX = 32;
@@ -132,7 +133,7 @@
     document.addEventListener("mousemove", function (event) {
       mousePosX = event.clientX;
       mousePosY = event.clientY;
-    });
+    }, { signal: listeners.signal });
     
     if (persistPosition) {
       window.addEventListener("beforeunload", function (event) {
@@ -147,27 +148,18 @@
           idleAnimationFrame: idleAnimationFrame,
           bgPos: nekoEl.style.backgroundPosition
         }));
-      });
+      }, { signal: listeners.signal });
     }
     
-    window.requestAnimationFrame(onAnimationFrame);
-  }
-
-  let lastFrameTimestamp;
-
-  function onAnimationFrame(timestamp) {
-    // Stops execution if the neko element is removed from DOM
-    if (!nekoEl.isConnected) {
-      return;
-    }
-    if (!lastFrameTimestamp) {
-      lastFrameTimestamp = timestamp;
-    }
-    if (timestamp - lastFrameTimestamp > 100) {
-      lastFrameTimestamp = timestamp;
+    const interval = setInterval(() => {
+      // Stops execution if the neko element is removed from DOM
+      if (!nekoEl.isConnected) {
+        clearInterval(interval);
+        listeners.abort();
+        return;
+      }
       frame();
-    }
-    window.requestAnimationFrame(onAnimationFrame);
+    }, 100);
   }
 
   function setSprite(name, frame) {

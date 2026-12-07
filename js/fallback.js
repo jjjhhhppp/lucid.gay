@@ -13,6 +13,10 @@
  *   <span class="prompt">. Nothing is left clickable.
  * - <script data-fb-cat="..."> : sets data-cat on the fallback script, for
  *   libraries that resolve assets relative to their own src (oneko).
+ * - data-fb-box on any element: no mirror exists. If an <img> or <script>
+ *   inside it fails, the whole element is removed. This also covers what
+ *   the script writes into it (the view counter document.writes a second
+ *   script).
  *
  * NOTES:
  * - Capture phase is required; error events on img and script do not bubble.
@@ -21,7 +25,12 @@
  */
 addEventListener('error', function (e) {
   var el = e.target, d = el.dataset;
-  if (!d || d.fb === undefined) return;
+  if (!d) return;
+
+  var box = el.closest('[data-fb-box]');
+  if (box) { box.remove(); return; }
+
+  if (d.fb === undefined) return;
 
   var fb = d.fb;
   delete d.fb;

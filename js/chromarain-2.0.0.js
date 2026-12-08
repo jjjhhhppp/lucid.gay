@@ -1,9 +1,9 @@
 /*
- * chromarain: arrows fall and spin behind the page, in every colour, and
- * move out of the cursor's way. written for lucid.gay by a friend; this is
- * a smaller rewrite of their 1.0.9.
+ * chromarain 2.0.0: arrows fall and spin behind the page, in every colour,
+ * and move out of the cursor's way. written for lucid.gay by a friend; 2.0.0
+ * is a smaller rewrite of their 1.0.9, without its toggle api.
  *
- *   <script src="js/chromarain.js" data-gif="images/ddr_arrow.gif" data-gif-size="150px"></script>
+ *   <script src="js/chromarain-2.0.0.js" data-gif="images/ddr_arrow.gif" data-gif-size="150px"></script>
  *
  * goes at the end of <body>. data-gif-size is in px, default 48. the gif
  * should be square. off for visitors who ask for reduced motion.

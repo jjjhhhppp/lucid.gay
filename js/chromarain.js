@@ -15,7 +15,7 @@
   const gif = tag.dataset.gif;
   const size = parseFloat(tag.dataset.gifSize) || 48;
 
-  const COUNT = 30;
+  const COUNT = 60;
   const REACH = 150, PUSH = 100; // the cursor pushes arrows within REACH px, by up to PUSH px
   const SPACE = 90, NUDGE = 60;  // meanwhile arrows closer than SPACE px push each other apart
   const EASE = 0.15;             // share of the way to its pushed spot an arrow moves per frame

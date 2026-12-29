@@ -1,7 +1,7 @@
 /*
  * chromarain 2.0.0: arrows fall and spin behind the page, in every colour,
- * and move out of the cursor's way. written for lucid.gay by a friend; 2.0.0
- * is a smaller rewrite of their 1.0.9, without its toggle api.
+ * and move out of the cursor's way. 2.0.0 is a smaller rewrite of 1.0.9,
+ * without its toggle api.
  *
  *   <script src="js/chromarain-2.0.0.js" data-gif="images/arrow.png" data-gif-size="150px"></script>
  *

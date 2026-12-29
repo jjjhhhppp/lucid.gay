@@ -7,7 +7,7 @@ hand-written html, css and js. no build step, no framework. github pages serves 
 ## what's here
 
 - `index.html`, `css/`, `js/`: the page
-- `buttons/`, `images/whattime.svg`, `js/oneko/`: local copies of what the page loads from other sites. `js/fallback.js`
+- `buttons/`, `images/whattime.svg`, `js/oneko/`: local copies, mostly of what the page loads from other sites. `js/fallback.js`
   swaps one in when the remote one doesn't load
 - `pgp.txt`: my public key
 - `lucid_88x31.png`: my button, take it for your own site
@@ -22,7 +22,6 @@ hand-written html, css and js. no build step, no framework. github pages serves 
   (https://github.com/LemmaEOF/Lemmas-DDRainbow), MIT, see `images/arrow.LICENSE`. tinted red and scaled down here
 - `audio/bg_audio.mp3`: FREEDOM DiVE↓ by xi, the music box arrangement by R3 Music Box
   (https://www.youtube.com/watch?v=BE5Q-g6xDSw). R3 Music Box lets it be used as background music without asking
-
 
 ## about
 

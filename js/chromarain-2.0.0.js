@@ -5,7 +5,7 @@
  *
  *   <script src="js/chromarain-2.0.0.js" data-gif="images/arrow.png" data-gif-size="150px"></script>
  *
- * goes at the end of <body>. data-gif-size is in px, default 48. the gif
+ * goes at the end of <body>. data-gif-size is in px, default 48. the picture
  * should be square. off for visitors who ask for reduced motion.
  */
 (() => {

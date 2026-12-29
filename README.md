@@ -18,6 +18,8 @@ hand-written html, css and js. no build step, no framework. github pages serves 
 - `buttons/`: each button belongs to the site it links to
 - `images/whattime.svg`: a copy of my badge from whattime.link
 - `js/oneko/`: oneko.js by adryd, MIT, see `js/oneko/LICENSE`
+- `images/arrow.png`: made from the receptor of Lemma's DDRainbow noteskin by Meredith Espinosa
+  (https://github.com/LemmaEOF/Lemmas-DDRainbow), MIT, see `images/arrow.LICENSE`. tinted red and scaled down here
 - `audio/bg_audio.mp3`: FREEDOM DiVE↓ by xi, the music box arrangement by R3 Music Box
   (https://www.youtube.com/watch?v=BE5Q-g6xDSw). R3 Music Box lets it be used as background music without asking
 
